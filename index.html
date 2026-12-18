@@ -11,13 +11,16 @@
     <title>성과 분석 · ARTE</title>
     <link href="atlas.css" rel="stylesheet" />
     <link rel="stylesheet" href="site-nav.css" />
+    <link rel="stylesheet" href="evidence.css" />
   </head>
   <body>
     <div class="app">
       <header class="site-header">
         <a class="site-brand" href="./">ARTE <span>/ 전략 작업공간</span></a>
         <nav aria-label="주 메뉴">
+          <a href="dashboard.html">대시보드</a>
           <a href="./" aria-current="page">성과 분석</a>
+          <a href="research.html">Research Graph</a>
           <a href="mail.html#inbox">협업 게시판</a>
         </nav>
       </header>
@@ -42,6 +45,13 @@
         </div>
         <section aria-label="실험 요약" class="overview">
           <div>실험 장부 연결 중…</div>
+        </section>
+        <section id="evidence" hidden>
+          <details>
+            <summary><strong id="evidence-title"></strong> <span id="alignment"></span></summary>
+            <div id="evidence-body"></div>
+          </details>
+          <a id="graph-link">Research Graph ↗</a>
         </section>
         <div class="explorer">
           <section class="graph-panel">
